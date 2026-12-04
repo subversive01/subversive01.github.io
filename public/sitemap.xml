@@ -9,7 +9,7 @@
   </url>
   <url>
     <loc>https://sbhcsecurity.com/research/</loc>
-    <lastmod>2026-08-31</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://sbhcsecurity.com/research/daa/</loc>
@@ -17,6 +17,10 @@
     <image:image>
       <image:loc>https://sbhcsecurity.com/assets/blog/research-log-og.png</image:loc>
     </image:image>
+  </url>
+  <url>
+    <loc>https://sbhcsecurity.com/research/tpwaits/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://sbhcsecurity.com/projects/</loc>

@@ -168,6 +168,7 @@ for (const file of htmlFiles) {
       href.startsWith("https://sbhcsecurity.com") ||
       href === "https://github.com/subversive01/station562-badge" ||
       href === "https://github.com/subversive01/DAA-experimental-evaluation" ||
+      href === "https://github.com/subversive01/tpwaits/tree/v0.10.0" ||
       href === "https://peps.python.org/pep-0659/" ||
       href === "https://github.com/brandtbucher/specialist" ||
       href === "https://v8.dev/blog/javascript-code-coverage" ||

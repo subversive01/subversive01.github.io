@@ -83,3 +83,8 @@ const published = entry.data.publishedAt.toLocaleDateString("en-US", {
     <SiteFooter />
   </div>
 </BaseLayout>
+
+<style>
+  .prose { min-width: 0; }
+  .prose :global(pre) { overflow-x: auto; }
+</style>
