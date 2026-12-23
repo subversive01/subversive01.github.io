@@ -138,9 +138,16 @@ for (const file of htmlFiles) {
   if (!html.includes('rel="sitemap" type="application/xml" href="/sitemap.xml"')) {
     failures.push(`${name}: missing sitemap discovery link`);
   }
+  const projectAuthor = {
+    "badge/index.html": "Station 562",
+    "projects/index.html": "SBHC Security"
+  }[name];
+  if ((html.match(/<meta\s+name="author"/gi) ?? []).length !== 1) {
+    failures.push(`${name}: expected one author tag`);
+  }
   for (const metadata of [
     'name="description"',
-    'name="author" content="Mario Oliva"',
+    `name="author" content="${projectAuthor ?? "Mario Oliva"}"`,
     'property="og:locale" content="en_US"',
     'property="og:title"',
     'property="og:description"',

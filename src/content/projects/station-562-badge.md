@@ -13,7 +13,7 @@ readingMinutes: 2
 
 ## About the build
 
-Station 562 Badge is my ongoing ESP32 hardware and firmware project. It combines
+Station 562 is an ESP32 hardware and firmware project. It combines
 the physical badge, production firmware, owner documentation, safe self-flashing
 tools, and a signed six-stage hardware CTF.
 
